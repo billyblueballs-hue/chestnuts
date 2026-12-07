@@ -1,0 +1,32 @@
+{
+  "routes": [
+    {
+      "src": "/",
+      "dest": "/",
+      "headers": {
+        "Access-Control-Allow-Origin": "*",
+        "X-Content-Type-Options": "nosniff",
+        "Feature-Policy": "*",
+        "Referrer-Policy": "origin"
+      }
+    },
+    {
+      "src": "/#json=.*",
+      "dest": "/",
+      "headers": {
+        "Access-Control-Allow-Origin": "*",
+        "X-Content-Type-Options": "nosniff",
+        "Feature-Policy": "*",
+        "Referrer-Policy": "origin"
+      }
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "/(.+)",
+      "dest": "/",
+      "status": 301
+    }
+  ]
+}
